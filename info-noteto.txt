@@ -1,0 +1,7 @@
+Use https://noteto.needleinthehay.de/ to edit the noteto-templates
+
+1. https://noteto.needleinthehay.de/
+2. Load from JSON3
+3. Edit file 
+4. Save as JSON
+5. Export to PNG
